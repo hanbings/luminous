@@ -1,4 +1,7 @@
-use crate::{agent::Agent, memory::MemoryIndexable, persistence::PersonalityIndexable};
+use crate::{
+    kernel::agent::Agent, kernel::memory::MemoryIndexable,
+    kernel::persistence::PersonalityIndexable,
+};
 
 pub trait ShortTermMemoryAgent:
     Agent<String, String> + MemoryIndexable<String, String, String>
