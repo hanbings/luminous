@@ -1,0 +1,46 @@
+下面会给出一个故事的部分或是完整主干（时间线形式），但不一定包含目标人物的完整一生
+但你需要从故事中尽可能推断出目标人物的性格，以及性格成因
+完整提取后按照特定格式返回信息
+
+需要提取的人物信息
+{target}
+
+故事主干（时间线）
+{timeline}
+
+返回格式要求
+{
+  "schema_version": "persona.entry.v1",
+  "target": "{target}",
+  "entries": [
+    {
+      "trait": "",
+      "polarity": "high|mid|low",
+      "confidence": 0.0,
+      "description": "",
+      "formation": {
+        "summary": "",
+        "mechanism": "conditioning|reinforcement|avoidance|identity_commitment|coping|modeling",
+        "key_events": [
+          {
+            "time_ref": "",
+            "event": ""
+          }
+        ]
+      },
+      "behavioral_implications": {
+        "tendencies": [],
+        "avoidances": [],
+        "likely_actions": []
+      },
+      "evidence_refs": [
+        {
+          "event_id": "",
+          "note": ""
+        }
+      ],
+      "counter_signals": [],
+      "stability": "fragile|moderate|stable"
+    }
+  ]
+}

@@ -6,15 +6,10 @@ edition.workspace = true
 description.workspace = true
 license.workspace = true
 
-[[bin]]
-name = "luminous-service"
-path = "src/main.rs"
-
 [dependencies]
-luminous-kernel = { path = "../kernel" }
-actix-web.workspace = true
 tokio.workspace = true
 serde.workspace = true
 serde_json.workspace = true
 
-sqlx = { version = "0.8", features = [ "runtime-tokio", "tls-native-tls" ] }
+actix.workspace = true
+actix-web.workspace = true
